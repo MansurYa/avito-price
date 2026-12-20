@@ -1,0 +1,11 @@
+# Нужен PyTorch с поддержкой видеокарты. Проверено на 2.14.1+cu132.
+torch>=2.6
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.6.1
+matplotlib==3.10.8
+transformers==4.56.2
+huggingface-hub==0.36.2
+ipykernel==7.4.0
+jupyterlab>=4,<5
